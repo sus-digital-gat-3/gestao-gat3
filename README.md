@@ -2,31 +2,40 @@
 
 Repositório oficial de gestão, acompanhamento e transparência das atividades, metas e entregas do **Grupo de Aprendizagem Tutorial 3 (GAT 3)** — **PET-Saúde Digital (UFRB / IFBA — SMS/SAJ)**, com atuação na **Vigilância Sanitária (VISA)** e na **Vigilância Epidemiológica (VIEP)**.
 
-## Painel de Acompanhamento (GitHub Projects)
+## Acessos Rápidos
 
-➡️ **[Acessar Quadro e Planilha Viva — Acompanhamento GAT 3](https://github.com/orgs/sus-digital-gat-3/projects/1)**
+- **[Painel e Planilha Viva — GitHub Project #1](https://github.com/orgs/sus-digital-gat-3/projects/1)**
+- **[Plano de Trabalho Completo — Metas, Indicadores, Resultados Esperados e 15 Entregas](docs/plano-de-trabalho-gat3.md)**
+- **[Lista de Issues (59 tarefas + 32 sub-issues)](https://github.com/sus-digital-gat-3/gestao-gat3/issues)**
+- **[Marcos de Monitoramento (4 Relatórios Semestrais)](https://github.com/sus-digital-gat-3/gestao-gat3/milestones)**
 
-O painel conta com campos personalizados para filtragem e agrupamento por **Status**, **Frente / Projeto**, **Eixo SUS Digital**, **Meta vinculada**, **Tipo de atividade**, **Setor (VISA/VIEP)**, **Entrega Oficial**, **Tipo da Entrega**, **Prioridade**, **Qtd. planejada**, **Qtd. executada (1º Rel.)** e **Facilidades / Dificuldades**.
+---
+
+## Perfil do Grupo (Planilha Oficial)
+
+- **Redes de Atenção à Saúde:** Não se aplica;
+- **Público-Alvo:** Trabalhadores da Vigilância Sanitária e Epidemiológica, gestores da SMS/SAJ e profissionais das unidades de saúde envolvidos nas notificações
+- **Ambientes de aprendizagem:** Ambientes de Gestão do SUS · Recursos Tecnológicos para Aprendizagem — *Coordenação de Vigilância em Saúde, VISA e VIEP – SMS/SAJ; UFRB/IFBA e recursos tecnológicos para aprendizagem*
 
 ---
 
 ## Eixos e Iniciativas do Programa SUS Digital contemplados
 
 ### Eixo 1 — Cultura de Saúde Digital, Formação e Educação Permanente
-- **I** — Formação e educação permanente em saúde digital;
-- **II** — Fortalecimento do ecossistema de saúde digital, inovação aberta, rede colaborativa e cocriação;
-- **IV** — Fomento à cultura da proteção de dados pessoais e sensíveis de saúde;
-- **V** — Qualificação dos registros em saúde.
+- I - formação e educação permanente em saúde digital;
+- II - fortalecimento do ecossistema de saúde digital, por meio da promoção de inovação aberta, da estruturação de rede colaborativa para o compartilhamento de experiências, conhecimentos, cultura e práticas entre os atores e da cocriação com cidadãos e a sociedade civil organizada;
+- IV - fomento à cultura da proteção de dados pessoais e sensíveis de saúde;
+- V - qualificação dos registros em saúde.
 
 ### Eixo 2 — Soluções Tecnológicas e Serviços de Saúde Digital no âmbito do SUS
-- **III** — Fortalecimento dos mecanismos de segurança de acesso aos sistemas, dados e informações de saúde;
-- **IV** — Indução da estruturação e do funcionamento de soluções tecnológicas e serviços de saúde digital nos estabelecimentos e serviços de saúde.
+- III - fortalecimento dos mecanismos de segurança de acesso aos sistemas, dados e informações de saúde;
+- IV - indução da estruturação e do funcionamento de soluções tecnológicas e serviços de saúde digital no âmbito dos estabelecimentos e serviços de saúde;
 
 ### Eixo 3 — Interoperabilidade, Análise e Disseminação de Dados e Informações de Saúde
-- **II** — Gestão e governança no compartilhamento de dados de saúde;
-- **III** — Elaboração de estudos técnicos, diretrizes e protocolos, análise e disseminação de dados para subsidiar estratégias de saúde digital e inovação em saúde;
-- **V** — Promoção da disseminação de dados e informações em saúde mantendo confidencialidade, privacidade, proteção de dados e segurança da informação pessoal;
-- **VI** — Preservação da autenticidade, integridade, rastreabilidade e qualidade da informação em saúde.
+- II - gestão e governança no compartilhamento de dados de saúde;
+- III - elaboração de estudos técnicos, diretrizes e protocolos, análise e disseminação de dados para subsidiar estratégias de saúde digital e inovação em saúde;
+- V - promoção da disseminação de dados e informações em saúde, mantendo-se a confidencialidade, privacidade, proteção de dados e segurança da informação de saúde pessoal;
+- VI - preservação da autenticidade, integridade, rastreabilidade e qualidade da informação em saúde.
 
 ---
 
